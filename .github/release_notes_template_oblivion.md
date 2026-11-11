@@ -29,10 +29,11 @@ fonts (`Ceurope.gdr`) are optional and also yours to supply.
 
 ### What's playable
 
-All twelve levels: the boot menus, class choice, scripted cutscenes and
-dialogue, real-time combat and monster AI, XP and levelling, spells and
-special attacks, inventory, shop and item logic, pickups and loot, the
-random dungeons, and save/load. Controls are modern -- WASD or a gamepad,
+The complete game -- 1.0.0 was the first stable release. All twelve
+levels: the boot menus, class choice, scripted cutscenes and dialogue,
+real-time combat and monster AI, XP and levelling, spells and special
+attacks, inventory, shop and item logic, pickups and loot, the random
+dungeons, save/load and the end credits. Controls are modern -- WASD or a gamepad,
 mouse or right-stick aiming (see `README.txt`).
 
 ### Notes

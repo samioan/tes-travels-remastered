@@ -76,20 +76,26 @@ real differences where it doesn't. **Phase 3 (the PC port) is underway**
 -- movement, combat and starting a new character are playable, with its
 own launcher; see "Playing it" below.
 
-**Oblivion's phase 1 has not started.** Its `.scr`/`.cml`/`.jtm` formats
-are fully opaque and will need the Superscape engine's own parsing code
-read through first.
+**Oblivion is complete -- v1.0.0, the first stable release of any of the
+three.** All phases are done: the ten classes are renamed (`oblivion/src/`),
+the opaque Superscape `.scr`/`.cml`/`.jtm` formats are fully reversed
+(`oblivion/docs/ASSET_FORMATS.md`, `SCR_OPCODES.md`), and the port is an
+engine reimplementation that plays all 12 levels start to finish from the
+original data, with modern controls, widescreen and a self-updating
+launcher. Future updates (bug fixes, polish) are possible but nothing is
+outstanding -- see `oblivion/docs/PORT_ROADMAP.md`.
 
 ## Playing it
 
-Both Dawnstar and Stormhold have a real, downloadable build: a small
-launcher (`Dawnstar.exe`/`Stormhold.exe`) that asks for your own copy of
+All three games have a real, downloadable build: a small launcher
+(`Dawnstar.exe`/`Stormhold.exe`/`Oblivion.exe`) that asks for your own copy of
 the matching `.jar`, unpacks it, and starts the game -- no other setup,
 and each updates itself from this repo's
 [Releases](https://github.com/samioan/tes-travels-remastered/releases)
-page (tagged `dawnstar-v*`/`stormhold-v*` respectively, so the two never
-fight over "the latest release"). See `dawnstar/port/src/launcher/`/
-`stormhold/port/src/launcher/` for how each one works and
-`dawnstar/docs/ITCH_PAGE.md` for the itch.io page copy. Stormhold is
+page (tagged `dawnstar-v*`/`stormhold-v*`/`oblivion-v*` respectively, so
+the three never fight over "the latest release"). See each game's
+`port/src/launcher/` for how its launcher works and its
+`docs/ITCH_PAGE.md` for the itch.io page copy. Oblivion's releases from
+`oblivion-v1.0.0` on are stable (not pre-releases). Stormhold is
 still missing saving/loading, the inventory/skills/spells menu, and NPCs
 -- see `stormhold/docs/PORT_ROADMAP.md` for exactly what's ported so far.

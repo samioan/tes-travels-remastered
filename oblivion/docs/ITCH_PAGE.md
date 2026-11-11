@@ -65,13 +65,14 @@ and set off across all 12 levels.
   the sides.
 - **It updates itself** from the GitHub releases, and asks first.
 
-### State of the port
+### Version 1.0.0 -- complete
 
-The engine is feature-complete: movement, combat (melee, ranged, specials),
-dungeons, shops, NPCs, saving and loading, and all 12 levels. What's left is
-polish and a full hands-on play-through rather than missing systems -- if
-something looks or plays wrong, `user\oblivion_port.log` records what the
-game did and is the right thing to attach to a bug report.
+This is a finished, stable release: movement, combat (melee, ranged,
+specials), dungeons, shops, NPCs, saving and loading, the end credits, and
+all 12 levels, played through start to finish. Future updates may still come
+(bug fixes, polish), and the launcher installs them for you. If something
+looks or plays wrong, `user\oblivion_port.log` records what the game did and
+is the right thing to attach to a bug report.
 
 Source, the full milestone-by-milestone record of how it was reverse
 engineered, and the issue tracker:

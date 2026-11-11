@@ -198,12 +198,23 @@ Canvas for its size, so this is a port decision).
   centring, column-blank menus and the Settings menu; `--width N` renders
   headless at any canvas width.
 
-**The port is feature-complete** against the original's engine. Remaining work
-is verification and polish, not milestones.
+## Status: complete -- v1.0.0
+
+**Oblivion Remastered 1.0.0 is the first stable release** (`oblivion-v1.0.0`).
+The port is feature-complete against the original's engine and all 12 levels
+are playable start to finish -- boot menus, class choice, cutscenes and
+dialogue, combat, levelling, spells, inventory, shops, the random dungeons,
+save/load and the end credits -- on top of the PC additions (modern keyboard,
+mouse and gamepad controls, widescreen, borderless fullscreen, the
+self-updating launcher). There are no open milestones: the project is done.
+
+Future updates are still possible -- bug fixes from player reports, or polish
+that turns up -- and would ship as `oblivion-v1.x.y` releases the launcher
+picks up by itself. Bug reports: attach `user\oblivion_port.log`.
 
 Open questions from the reverse-engineering docs are settled (see
 `CLASS_MAP.md`): `table6` = pickup definitions, `pairTable` = shop stock, the
 `END_LEVEL` / `GENERATE_DUNGEON` operands, and the meaning of states 4 and 9.
 The level-1 black vertical bars are the prison-cell bars (thin dark poles with
-light glints, standing round the prisoners). Left: a hands-on play-through of
-all 12 levels.
+light glints, standing round the prisoners). The hands-on play-through of all
+12 levels is done; the bugs it turned up were fixed in 0.1.1.

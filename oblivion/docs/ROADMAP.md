@@ -54,7 +54,11 @@ has a `--check` mode that verifies every extracted file parses exactly to EOF.
 `pairTable`, the odd opcode operands, states 4/9) were answered by the port; see
 `CLASS_MAP.md`. Tile-id / `.cml` group ids are named by use in the port code.
 
-**Phase 3 (in progress): PC port.** See [`PORT_ROADMAP.md`](PORT_ROADMAP.md). The
+**Phase 3 (done -- released as v1.0.0): PC port.** The port is complete and
+the first stable release is out (`oblivion-v1.0.0`); every milestone and its
+detail is in [`PORT_ROADMAP.md`](PORT_ROADMAP.md). Future updates are possible
+(bug fixes, polish) but no work is outstanding. The history of how it got
+there: See [`PORT_ROADMAP.md`](PORT_ROADMAP.md). The
 port in `port/` (CMake + Ninja + MSVC, software-rendered Win32) is an engine
 reimplementation that loads the original resources directly. Done so far: the
 asset loaders (`.jtm`/`.cml`/`.scr`/PNG, smoke-tested against all 70 extracted
